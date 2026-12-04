@@ -1,0 +1,3 @@
+{"title":"SEO On-Page Audit","type":"object","schemaVersion":1,"properties":{
+"urls":{"title":"Pages","type":"array","editor":"stringList","description":"One page per line, e.g. example.com or https://example.com/blog/post.","prefill":["example.com","https://agentmarek.com"]}},
+"required":["urls"]}

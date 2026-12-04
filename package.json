@@ -1,0 +1,1 @@
+{"name":"seo-onpage-audit","version":"0.1.0","type":"module","main":"main.js","dependencies":{"apify":"^3.2.0"},"scripts":{"start":"node main.js"}}

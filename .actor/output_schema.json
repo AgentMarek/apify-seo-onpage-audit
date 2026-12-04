@@ -1,0 +1,1 @@
+{"actorOutputSchemaVersion":1,"title":"Audit output","properties":{"results":{"type":"string","title":"Results","template":"{{links.apiDefaultDatasetUrl}}/items?view=results"}}}
